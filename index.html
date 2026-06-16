@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido Especial</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #fff0f5;
+        }
+
+        h1 { color: #d63384; margin-bottom: 30px; }
+
+        .botoes {
+            display: flex;
+            gap: 20px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            transition: opacity 0.1s;
+        }
+
+        #btnSim { background-color: #4CAF50; color: white; }
+        #btnNao { background-color: #f44336; color: white; }
+    </style>
+</head>
+<body>
+
+    <h1>Quer casar comigo?</h1>
+    <div class="botoes">
+        <button id="btnSim" onclick="aceitar()">SIM</button>
+        <button id="btnNao" onclick="sumirENovamente()">NÃO</button>
+    </div>
+
+    <script>
+        function sumirENovamente() {
+            const btnNao = document.getElementById('btnNao');
+            
+            // Faz o botão sumir instantaneamente
+            btnNao.style.opacity = '0';
+            
+            // Reaparece após 300 milissegundos no mesmo lugar
+            setTimeout(() => {
+                btnNao.style.opacity = '1';
+            }, 300);
+        }
+
+        function aceitar() {
+            alert("Eu sabia que você diria SIM! ❤️");
+        }
+    </script>
+</body>
+</html>
